@@ -23,7 +23,7 @@ import subprocess
 model = ChatOpenAI(
     # 如果没有配置环境变量，请用阿里云百炼API Key替换：api_key="sk-xxx"
     model="deepseek-flash",  
-    api_key="sk-cec462893dda438e9224a83351c9ff52",
+    api_key="",
     base_url="https://api.deepseek.com",
     extra_body={"enable_thinking": False}
 )
